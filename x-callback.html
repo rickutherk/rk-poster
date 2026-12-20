@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Connecting…</title>
+<style>body{font-family:system-ui,sans-serif;background:#0f1115;color:#e8e8e8;display:grid;place-items:center;min-height:100vh;margin:0}p{opacity:.8}</style>
+</head>
+<body>
+<div>
+  <h2>Connecting your account…</h2>
+  <p>Sending you back to RK Clipping Academy on this computer.</p>
+</div>
+<script>
+  // This platform only allows https return addresses, so it lands here first and we hand the
+  // login code straight back to the app running on this computer.
+  location.replace("http://localhost:8000/oauth/x/callback" + location.search + location.hash);
+</script>
+</body>
+</html>
